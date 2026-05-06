@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кедр Бьюти</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+      margin: 0;
+    }
+
+    /* HEADER с фоновой картинкой */
+    header {
+      position: relative;
+      text-align: center;
+      color: #fff;
+      padding: 100px 20px 50px;
+      background: url('https://images.unsplash.com/photo-1611078481812-c720e1c20328?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5MnwwfDF8c2VhcmNofDJ8fGJlbGF1dGllJTIwc2Fsb258ZW58MHx8fHwxNjg4MTM5OTkz&ixlib=rb-4.0.3&q=80&w=1600') no-repeat center center;
+      background-size: cover;
+      background-blend-mode: lighten;
+      box-shadow: inset 0 0 0 1000px rgba(255,255,255,0.2);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      margin: 0;
+      color: #2c3e50;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.15);
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: 500;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e67e22;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #34495e;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    td.price {
+      text-align: right;
+      font-weight: 600;
+      color: #e67e22;
+    }
+
+    .contact a {
+      color: #e67e22;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .booking form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin-top: 20px;
+    }
+
+    .booking label {
+      font-weight: 500;
+    }
+
+    .booking input, .booking select, .booking button {
+      padding: 12px;
+      font-size: 1rem;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .booking button {
+      background-color: #e67e22;
+      color: #fff;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .booking button:hover {
+      background-color: #d35400;
+    }
+
+    @media(max-width: 600px){
+      header h1 {
+        font-size: 2.5rem;
+      }
+      nav a {
+        display: block;
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Кедр Бьюти</h1>
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#contacts">Контакты</a>
+    <a href="#booking">Запись</a>
+  </nav>
+</header>
+
+<section id="services">
+  <h2>Услуги</h2>
+
+  <h3>Женская стрижка</h3>
+  <table>
+    <tr><td>Короткие волосы</td><td class="price">2400 ₽</td></tr>
+    <tr><td>Средние волосы</td><td class="price">2700 ₽</td></tr>
+    <tr><td>Длинные волосы</td><td class="price">3500 ₽</td></tr>
+  </table>
+
+  <h3>Маникюр</h3>
+  <table>
+    <tr><td>Маникюр + покрытие лак</td><td class="price">1800 ₽</td></tr>
+    <tr><td>Маникюр + покрытие гель-лака</td><td class="price">2600 ₽</td></tr>
+    <tr><td>Маникюр + гель-лак + снятие</td><td class="price">3000 ₽</td></tr>
+  </table>
+
+  <h3>Педикюр</h3>
+  <table>
+    <tr><td>Классика</td><td class="price">2500 ₽</td></tr>
+    <tr><td>Сложный</td><td class="price">3400 ₽</td></tr>
+  </table>
+
+  <h3>Брови и ресницы</h3>
+  <table>
+    <tr><td>Брови краска + архитектура/коррекция</td><td class="price">2200 ₽</td></tr>
+    <tr><td>Брови хна + архитектура/коррекция</td><td class="price">2500 ₽</td></tr>
+    <tr><td>Архитектура/коррекция бровей</td><td class="price">1000 ₽</td></tr>
+    <tr><td>Ресницы окрашивание</td><td class="price">1200 ₽</td></tr>
+  </table>
+
+  <h3>Окрашивание волос</h3>
+  <table>
+    <tr><td>Корни</td><td class="price">5000 ₽</td></tr>
+    <tr><td>Средние волосы</td><td class="price">5400 ₽</td></tr>
+    <tr><td>Длинные волосы</td><td class="price">6500 ₽</td></tr>
+    <tr><td>Мелирование 1/2/3</td><td class="price">6500 / 7500 / 9000 ₽</td></tr>
+  </table>
+
+  <h3>Мужской зал</h3>
+  <table>
+    <tr><td>Мужская стрижка</td><td class="price">2000 ₽</td></tr>
+    <tr><td>Мужской камуфляж седины</td><td class="price">2500 ₽</td></tr>
+    <tr><td>Мужской маникюр</td><td class="price">1800 ₽</td></tr>
+    <tr><td>Мужской педикюр</td><td class="price">3700 ₽</td></tr>
+  </table>
+</section>
+
+<section id="contacts" class="contact">
+  <h2>Контакты</h2>
+  <p>Адрес: <a href="https://yandex.ru/maps/?text=Москва, улица Кедрова, 5к1" target="_blank">Москва, улица Кедрова, 5к1</a></p>
+  <p>Телефон: <a href="tel:89859845910">8(985)984-59-10</a></p>
+</section>
+
+<section id="booking" class="booking">
+  <h2>Онлайн-запись</h2>
+  <form id="bookingForm">
+    <label for="service">Выберите услугу:</label>
+    <select id="service" name="service" required>
+      <optgroup label="Женская стрижка">
+        <option>Короткие волосы</option>
+        <option>Средние волосы</option>
+        <option>Длинные волосы</option>
+      </optgroup>
+      <optgroup label="Маникюр">
+        <option>Маникюр + покрытие лак</option>
+        <option>Маникюр + покрытие гель-лака</option>
+        <option>Маникюр + гель-лак + снятие</option>
+      </optgroup>
+      <optgroup label="Педикюр">
+        <option>Классика</option>
+        <option>Сложный</option>
+      </optgroup>
+      <optgroup label="Брови и ресницы">
+        <option>Брови краска + архитектура</option>
+        <option>Брови хна + архитектура</option>
+        <option>Архитектура бровей</option>
+        <option>Ресницы окрашивание</option>
+      </optgroup>
+      <optgroup label="Мужской зал">
+        <option>Мужская стрижка</option>
+        <option>Камуфляж седины</option>
+        <option>Мужской маникюр</option>
+        <option>Мужской педикюр</option>
+      </optgroup>
+    </select>
+
+    <label for="date">Выберите дату:</label>
+    <input type="date" id="date" required>
+
+    <label for="time">Выберите время:</label>
+    <input type="time" id="time" required>
+
+    <label for="name">Ваше имя:</label>
+    <input type="text" id="name" placeholder="Иван Иванов" required>
+
+    <label for="phone">Телефон:</label>
+    <input type="tel" id="phone" placeholder="8(985)123-45-67" required>
+
+    <button type="submit">Записаться</button>
+  </form>
+</section>
+
+<script>
+  document.getElementById('bookingForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Спасибо! Ваша запись принята.');
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
